@@ -1,0 +1,150 @@
+<?xml version="1.0"?>
+<MesParam xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <OnlineState>true</OnlineState>
+  <OfflineDataUploadFlag>false</OfflineDataUploadFlag>
+  <MesServerAddr>https://58.51.36.106:4432</MesServerAddr>
+  <UserLoginVerifyIAddr>http://172.21.30.92:31587/api/luoto-mes/IotController/UserLoginVerify</UserLoginVerifyIAddr>
+  <ObtainProcessingInfoIAddr>http://172.21.30.92:31587/api/luoto-mes/IotController/ObtainProcessingInformation</ObtainProcessingInfoIAddr>
+  <MachStatusReportIAddr>http://172.21.30.92:31587/api/equipment-service/IotController/MachStatusReport</MachStatusReportIAddr>
+  <MachAlarmReportIAddr>http://172.21.30.92:31587/api/equipment-service/IotController/MachAlarmReport</MachAlarmReportIAddr>
+  <FeedingReportIAddr>http://172.21.30.92:31587/api/luoto-mes/IotController/FeedingReport</FeedingReportIAddr>
+  <UnloadReportIAddr>http://172.21.30.92:31587/api/luoto-mes/IotController/UnloadReport</UnloadReportIAddr>
+  <MachProcParamCollectIAddr>http://172.21.30.92:31587/api/luoto-mes/IotController/MachProcParamCollect</MachProcParamCollectIAddr>
+  <ComponentInstallationIAddr>http://172.21.30.92:31587/api/equipment-service/IotController/ComponentInstallation</ComponentInstallationIAddr>
+  <ComponentRemovalIAddr>http://172.21.30.92:31587/api/equipment-service/IotController/ComponentRemoval</ComponentRemovalIAddr>
+  <ToolingUsageIAddr>http://172.21.30.92:31587/api/equipment-service/IotController/ToolingUsage</ToolingUsageIAddr>
+  <InboundCheckAndDataIAddr>http://172.21.30.92:31587/api/luoto-mes/IotController/InboundCheckAndData</InboundCheckAndDataIAddr>
+  <OutboundCheckAndDataIAddr>http://172.21.30.92:31587/api/luoto-mes/IotController/OutboundCheckAndData</OutboundCheckAndDataIAddr>
+  <MqAddress>127.0.0.1</MqAddress>
+  <MqPort>5672</MqPort>
+  <MqUserID />
+  <MqPassword />
+  <ExchangeName />
+  <MqQueueName />
+  <UploadToolUsageTimeSpan>3600</UploadToolUsageTimeSpan>
+  <OperateName>c5test</OperateName>
+  <AnoCoilCode>RB2G78TeZJFTD01001</AnoCoilCode>
+  <AnoCoil2Code>RB2EAE01ZJFTD01005</AnoCoil2Code>
+  <AnoOrderCode>PMCRB2EAC24101203F</AnoOrderCode>
+  <CatCoilCode>RB2G4H02FJHKD01002</CatCoilCode>
+  <CatCoil2Code>RB2EAC03FJFTD01005</CatCoil2Code>
+  <CatOrderCode>PMCRB2EAC24101203F</CatOrderCode>
+  <C_SepaCode>22070195*190266*A0*251024*5*02012</C_SepaCode>
+  <D_SepaCode>S240901G1-00695</D_SepaCode>
+  <E_SepaCode>S240907G1-00521</E_SepaCode>
+  <C_Sepa2Code />
+  <D_Sepa2Code>S240901H1-01185</D_Sepa2Code>
+  <E_Sepa2Code>S240121G1-00215</E_Sepa2Code>
+  <C_TapeCode>26030132*120353*A2*240119*01*028</C_TapeCode>
+  <D_TapeCode />
+  <E_TapeCode />
+  <C_Tape2Code>26030132*120353*A2*231214*01*022</C_Tape2Code>
+  <D_Tape2Code>26030132*120353*A2*240119*01*179</D_Tape2Code>
+  <E_Tape2Code>26030132*120353*A2*231214*01*052</E_Tape2Code>
+  <AnoTabCutCode />
+  <AnoElecCutCode>14150145-YJCQZJ-003A</AnoElecCutCode>
+  <CatTabCutCode />
+  <CatElecCutCode />
+  <C_SepaCutCode />
+  <D_SepaCutCode />
+  <E_SepaCutCode />
+  <CodeTapeCutCode />
+  <AnoCoilCodeOnlineFlag>true</AnoCoilCodeOnlineFlag>
+  <AnoCoil2CodeOnlineFlag>false</AnoCoil2CodeOnlineFlag>
+  <CatCoilCodeOnlineFlag>true</CatCoilCodeOnlineFlag>
+  <CatCoil2CodeOnlineFlag>false</CatCoil2CodeOnlineFlag>
+  <C_SepaCodeOnlineFlag>true</C_SepaCodeOnlineFlag>
+  <D_SepaCodeOnlineFlag>false</D_SepaCodeOnlineFlag>
+  <E_SepaCodeOnlineFlag>false</E_SepaCodeOnlineFlag>
+  <C_Sepa2CodeOnlineFlag>false</C_Sepa2CodeOnlineFlag>
+  <D_Sepa2CodeOnlineFlag>false</D_Sepa2CodeOnlineFlag>
+  <E_Sepa2CodeOnlineFlag>false</E_Sepa2CodeOnlineFlag>
+  <C_TapeCodeOnlineFlag>true</C_TapeCodeOnlineFlag>
+  <D_TapeCodeOnlineFlag>false</D_TapeCodeOnlineFlag>
+  <E_TapeCodeOnlineFlag>false</E_TapeCodeOnlineFlag>
+  <C_Tape2CodeOnlineFlag>false</C_Tape2CodeOnlineFlag>
+  <D_Tape2CodeOnlineFlag>false</D_Tape2CodeOnlineFlag>
+  <E_Tape2CodeOnlineFlag>false</E_Tape2CodeOnlineFlag>
+  <AnoTabCutCodeOnlineFlag>false</AnoTabCutCodeOnlineFlag>
+  <AnoElecCutCodeOnlineFlag>true</AnoElecCutCodeOnlineFlag>
+  <CatTabCutCodeOnlineFlag>false</CatTabCutCodeOnlineFlag>
+  <CatElecCutCodeOnlineFlag>false</CatElecCutCodeOnlineFlag>
+  <C_SepaCutCodeOnlineFlag>false</C_SepaCutCodeOnlineFlag>
+  <D_SepaCutCodeOnlineFlag>false</D_SepaCutCodeOnlineFlag>
+  <E_SepaCutCodeOnlineFlag>false</E_SepaCutCodeOnlineFlag>
+  <CodeTapeCutCodeOnlineFlag>false</CodeTapeCutCodeOnlineFlag>
+  <FactoryNo>10011</FactoryNo>
+  <LineName>RB2</LineName>
+  <MachineNo>XNY-C3-2F-037</MachineNo>
+  <WorkShopSection>RB2ZP</WorkShopSection>
+  <OprSequenceNo>3050</OprSequenceNo>
+  <WipOrderNo>Test_20260206</WipOrderNo>
+  <ProductionMode>1</ProductionMode>
+  <WipOrderNoList>
+    <string>PMCRB2G7X26072902F_4</string>
+  </WipOrderNoList>
+  <StartIP>192.168.3.131</StartIP>
+  <EndIP>192.168.3.171</EndIP>
+  <IntranetInfoDataList>
+    <IntranetInfoDataKit>
+      <NetIP>192.168.3.161</NetIP>
+      <ComputerName>DESKTOP-1025727</ComputerName>
+    </IntranetInfoDataKit>
+    <IntranetInfoDataKit>
+      <NetIP>192.168.3.141</NetIP>
+      <ComputerName>DESKTOP-1020991.local</ComputerName>
+    </IntranetInfoDataKit>
+    <IntranetInfoDataKit>
+      <NetIP>192.168.3.132</NetIP>
+      <ComputerName>DESKTOP-1025711.local</ComputerName>
+    </IntranetInfoDataKit>
+    <IntranetInfoDataKit>
+      <NetIP>192.168.3.131</NetIP>
+      <ComputerName>A-GKJ01.local</ComputerName>
+    </IntranetInfoDataKit>
+  </IntranetInfoDataList>
+  <ShareFolderName>d</ShareFolderName>
+  <NGFolderName>Mes数据</NGFolderName>
+  <UploadNGPictruePath>E:\MESAPP\TempNGPictrue</UploadNGPictruePath>
+  <UploadNGPictrue>false</UploadNGPictrue>
+  <EquipState>1</EquipState>
+  <UploadStateTimeSpan>3600</UploadStateTimeSpan>
+  <CodeReplaceLock />
+  <CodeReplaceDataList />
+  <Mysqlinfo>
+    <Server>localhost</Server>
+    <Port>3306</Port>
+    <User>root</User>
+    <Password>root</Password>
+    <Database>equipdata</Database>
+  </Mysqlinfo>
+  <MysqlRootPath>D:\</MysqlRootPath>
+  <MysqlPath />
+  <MysqldumpPath />
+  <Enable_MysqlBackup>false</Enable_MysqlBackup>
+  <MysqlBackupPath>E:\DatabaseBackup</MysqlBackupPath>
+  <MysqlBackupName>MySQLBackUp</MysqlBackupName>
+  <LastBackupTime>2024-02-18T15:39:34.5051031+08:00</LastBackupTime>
+  <BatteryNGTypeList>
+    <ValueTupleOfInt32StringString>
+      <Item1>-2</Item1>
+      <Item2>RB2-N3050-D01</Item2>
+      <Item3>电芯对齐度数据长度与配方层数不符</Item3>
+    </ValueTupleOfInt32StringString>
+    <ValueTupleOfInt32StringString>
+      <Item1>-1</Item1>
+      <Item2>RB2-N3050-D01</Item2>
+      <Item3>未获取Mes配方参数</Item3>
+    </ValueTupleOfInt32StringString>
+    <ValueTupleOfInt32StringString>
+      <Item1>1</Item1>
+      <Item2>RB2-N3050-D01</Item2>
+      <Item3>电芯对齐度异常</Item3>
+    </ValueTupleOfInt32StringString>
+    <ValueTupleOfInt32StringString>
+      <Item1>2</Item1>
+      <Item2>RB2-N3050-D01</Item2>
+      <Item3>电芯短路测试异常</Item3>
+    </ValueTupleOfInt32StringString>
+  </BatteryNGTypeList>
+</MesParam>

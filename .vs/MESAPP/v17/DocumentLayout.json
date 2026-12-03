@@ -1,0 +1,672 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|e:\\\u7A0B\u5E8F\u4EE3\u7801\\mesapp\\mesapp_cy121 20260922\\mesapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30AEC03-13F8-4879-9A55-A67A2BDAB0A9}|MesMoudle\\MesMoudle.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesmoudle\\mesparam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30AEC03-13F8-4879-9A55-A67A2BDAB0A9}|MesMoudle\\MesMoudle.csproj|solutionrelative:mesmoudle\\mesparam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30AEC03-13F8-4879-9A55-A67A2BDAB0A9}|MesMoudle\\MesMoudle.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesmoudle\\mesparamset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30AEC03-13F8-4879-9A55-A67A2BDAB0A9}|MesMoudle\\MesMoudle.csproj|solutionrelative:mesmoudle\\mesparamset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\endport_signal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\endport_signal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_acqsignal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_acqsignal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_scansignal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_scansignal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_codereplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_codereplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\dataset\\publicvar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|solutionrelative:dataset\\publicvar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F5BC0FC-FE2D-48FC-BF70-242C7C5B1E64}|Enity\\Enity.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\enity\\extensionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F5BC0FC-FE2D-48FC-BF70-242C7C5B1E64}|Enity\\Enity.csproj|solutionrelative:enity\\extensionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\batteryngcodesetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\batteryngcodesetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\batteryngcodesetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\batteryngcodesetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\iaddrsetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\iaddrsetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\iaddrsetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\iaddrsetform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_limitverify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_limitverify.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\dataset\\paramset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|solutionrelative:dataset\\paramset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65D150B9-DE60-4190-8DFF-C53EFA2AFECA}|LoginModule\\LoginModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\loginmodule\\loginhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65D150B9-DE60-4190-8DFF-C53EFA2AFECA}|LoginModule\\LoginModule.csproj|solutionrelative:loginmodule\\loginhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_compinstall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_compinstall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\manualparamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\manualparamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\manualparamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\manualparamform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\dataset\\customattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|solutionrelative:dataset\\customattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\configmodule\\passwordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|solutionrelative:configmodule\\passwordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\configmodule\\loadresourcedll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|solutionrelative:configmodule\\loadresourcedll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\configmodule\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|solutionrelative:configmodule\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\configmodule\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6A76B541-1C6A-4C52-9507-D945494C280B}|ConfigModule\\ConfigModule.csproj|solutionrelative:configmodule\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\endport_mes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\endport_mes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comsettingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comsettingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comsettingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comsettingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\dataset\\paramset_mes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|solutionrelative:dataset\\paramset_mes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F5BC0FC-FE2D-48FC-BF70-242C7C5B1E64}|Enity\\Enity.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\enity\\loghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F5BC0FC-FE2D-48FC-BF70-242C7C5B1E64}|Enity\\Enity.csproj|solutionrelative:enity\\loghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_readmdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_readmdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30AEC03-13F8-4879-9A55-A67A2BDAB0A9}|MesMoudle\\MesMoudle.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesmoudle\\mesinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30AEC03-13F8-4879-9A55-A67A2BDAB0A9}|MesMoudle\\MesMoudle.csproj|solutionrelative:mesmoudle\\mesinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_unloadreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_unloadreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\endport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\endport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_equipstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_equipstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\mesapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D6D5B98C-88FE-4B45-9CED-243D15D9E283}|MESAPP\\MESAPP.csproj|solutionrelative:mesapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\commodule_general.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\commodule_general.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F5BC0FC-FE2D-48FC-BF70-242C7C5B1E64}|Enity\\Enity.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\enity\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F5BC0FC-FE2D-48FC-BF70-242C7C5B1E64}|Enity\\Enity.csproj|solutionrelative:enity\\cryptohelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\dataset\\generaleventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E89ADCC1-09A2-435A-8388-14CB7F29B980}|DataSet\\DataSet.csproj|solutionrelative:dataset\\generaleventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\commodule\\comunit_obtainprocpar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{809D5A21-2537-4F05-8DBF-0F4921655380}|ComModule\\ComModule.csproj|solutionrelative:commodule\\comunit_obtainprocpar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\MainForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\MainForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\MainForm.cs",
+              "RelativeToolTip": "MESAPP\\MainForm.cs",
+              "ViewState": "AgIAAKwSAAAAAAAAAAAewL0SAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T05:52:28.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MesParam.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MesMoudle\\MesParam.cs",
+              "RelativeDocumentMoniker": "MesMoudle\\MesParam.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MesMoudle\\MesParam.cs",
+              "RelativeToolTip": "MesMoudle\\MesParam.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvx8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T06:17:10.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "MESAPP\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "MESAPP\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAACMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T01:31:43.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ComUnit_ScanSignal.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_ScanSignal.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_ScanSignal.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_ScanSignal.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_ScanSignal.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAA0wHEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T08:24:49.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ComUnit_AcqSignal.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_AcqSignal.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_AcqSignal.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_AcqSignal.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_AcqSignal.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAowNgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T02:26:16.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EndPort_Signal.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\EndPort_Signal.cs",
+              "RelativeDocumentMoniker": "ComModule\\EndPort_Signal.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\EndPort_Signal.cs",
+              "RelativeToolTip": "ComModule\\EndPort_Signal.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAMcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T03:15:53.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\MainForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\MainForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\MainForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "MESAPP\\MainForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-06T01:10:11.284Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BatteryNGCodeSetForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\BatteryNGCodeSetForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\BatteryNGCodeSetForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY120 20260910\\MESAPP\\BatteryNGCodeSetForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\MESAPP_CY120 20260910\\MESAPP\\BatteryNGCodeSetForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T08:03:46.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MesParamSet.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MesMoudle\\MesParamSet.cs",
+              "RelativeDocumentMoniker": "MesMoudle\\MesParamSet.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MesMoudle\\MesParamSet.cs",
+              "RelativeToolTip": "MesMoudle\\MesParamSet.cs",
+              "ViewState": "AgIAAJQCAAAAAAAAAAAkwKYCAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T06:17:15.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ComUnit_CodeReplace.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_CodeReplace.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_CodeReplace.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_CodeReplace.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_CodeReplace.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAiwAEBAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T05:52:50.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAddrSetForm.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\IAddrSetForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\IAddrSetForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\IAddrSetForm.cs",
+              "RelativeToolTip": "MESAPP\\IAddrSetForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T06:49:31.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExtensionHelper.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\Enity\\ExtensionHelper.cs",
+              "RelativeDocumentMoniker": "Enity\\ExtensionHelper.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\Enity\\ExtensionHelper.cs",
+              "RelativeToolTip": "Enity\\ExtensionHelper.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAYwKgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T07:17:47.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PublicVar.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\PublicVar.cs",
+              "RelativeDocumentMoniker": "DataSet\\PublicVar.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\PublicVar.cs",
+              "RelativeToolTip": "DataSet\\PublicVar.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAwwJMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:35:58.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAddrSetForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\IAddrSetForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\IAddrSetForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY120 20260909\\MESAPP\\IAddrSetForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\MESAPP_CY120 20260909\\MESAPP\\IAddrSetForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T06:06:00.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BatteryNGCodeSetForm.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\BatteryNGCodeSetForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\BatteryNGCodeSetForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\BatteryNGCodeSetForm.cs",
+              "RelativeToolTip": "MESAPP\\BatteryNGCodeSetForm.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAHQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T08:03:07.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ParamSet.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\ParamSet.cs",
+              "RelativeDocumentMoniker": "DataSet\\ParamSet.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\ParamSet.cs",
+              "RelativeToolTip": "DataSet\\ParamSet.cs",
+              "ViewState": "AgIAAF0CAAAAAAAAAAAiwHkCAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T06:47:17.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ComUnit_LimitVerify.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_LimitVerify.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_LimitVerify.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_LimitVerify.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_LimitVerify.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAuwL0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-26T06:28:03.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginHelper.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\LoginModule\\LoginHelper.cs",
+              "RelativeDocumentMoniker": "LoginModule\\LoginHelper.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\LoginModule\\LoginHelper.cs",
+              "RelativeToolTip": "LoginModule\\LoginHelper.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwEQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T00:33:46.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ComUnit_CompInstall.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_CompInstall.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_CompInstall.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_CompInstall.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_CompInstall.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAUBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T08:24:28.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ManualParamForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\ManualParamForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\ManualParamForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY114 20260714\\MESAPP\\ManualParamForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\MESAPP_CY114 20260714\\MESAPP\\ManualParamForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:57:51.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManualParamForm.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\ManualParamForm.cs",
+              "RelativeDocumentMoniker": "MESAPP\\ManualParamForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\ManualParamForm.cs",
+              "RelativeToolTip": "MESAPP\\ManualParamForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T03:57:40.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomAttribute.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\CustomAttribute.cs",
+              "RelativeDocumentMoniker": "DataSet\\CustomAttribute.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\CustomAttribute.cs",
+              "RelativeToolTip": "DataSet\\CustomAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T02:29:37.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EndPort_Mes.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\EndPort_Mes.cs",
+              "RelativeDocumentMoniker": "ComModule\\EndPort_Mes.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\EndPort_Mes.cs",
+              "RelativeToolTip": "ComModule\\EndPort_Mes.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAUwKEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T03:15:38.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ConfigForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ConfigModule\\ConfigForm.cs",
+              "RelativeDocumentMoniker": "ConfigModule\\ConfigForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY114 20260714\\ConfigModule\\ConfigForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\MESAPP_CY114 20260714\\ConfigModule\\ConfigForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T03:43:26.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ConfigModule\\App.config",
+              "RelativeDocumentMoniker": "ConfigModule\\App.config",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ConfigModule\\App.config",
+              "RelativeToolTip": "ConfigModule\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-14T03:43:31.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoadResourceDll.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ConfigModule\\LoadResourceDll.cs",
+              "RelativeDocumentMoniker": "ConfigModule\\LoadResourceDll.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ConfigModule\\LoadResourceDll.cs",
+              "RelativeToolTip": "ConfigModule\\LoadResourceDll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T03:43:34.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PassWordForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ConfigModule\\PassWordForm.cs",
+              "RelativeDocumentMoniker": "ConfigModule\\PassWordForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY114 20260714\\ConfigModule\\PassWordForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\MESAPP_CY114 20260714\\ConfigModule\\PassWordForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T03:43:35.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ComSettingForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComSettingForm.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComSettingForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY114 20260327\\ComModule\\ComSettingForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\MESAPP_CY114 20260327\\ComModule\\ComSettingForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T03:14:47.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ComSettingForm.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComSettingForm.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComSettingForm.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComSettingForm.cs",
+              "RelativeToolTip": "ComModule\\ComSettingForm.cs",
+              "ViewState": "AgIAAEMCAAAAAAAAAAAgwFoCAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T03:45:42.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ParamSet_Mes.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\ParamSet_Mes.cs",
+              "RelativeDocumentMoniker": "DataSet\\ParamSet_Mes.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\ParamSet_Mes.cs",
+              "RelativeToolTip": "DataSet\\ParamSet_Mes.cs",
+              "ViewState": "AgIAAKEBAAAAAAAAAAAAALQBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T00:55:24.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MesInterface.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MesMoudle\\MesInterface.cs",
+              "RelativeDocumentMoniker": "MesMoudle\\MesInterface.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MesMoudle\\MesInterface.cs",
+              "RelativeToolTip": "MesMoudle\\MesInterface.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAQwLEAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-09T11:53:14.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ComUnit_ReadMData.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_ReadMData.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_ReadMData.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_ReadMData.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_ReadMData.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAgwIoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-09T09:04:30.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LogHelper.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\Enity\\LogHelper.cs",
+              "RelativeDocumentMoniker": "Enity\\LogHelper.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\Enity\\LogHelper.cs",
+              "RelativeToolTip": "Enity\\LogHelper.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwGQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T09:01:38.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ComUnit_UnloadReport.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_UnloadReport.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_UnloadReport.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_UnloadReport.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_UnloadReport.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAUwIcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T03:37:11.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ComUnit_EquipState.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_EquipState.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_EquipState.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_EquipState.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_EquipState.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwDcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T06:26:08.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CryptoHelper.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\Enity\\CryptoHelper.cs",
+              "RelativeDocumentMoniker": "Enity\\CryptoHelper.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\Enity\\CryptoHelper.cs",
+              "RelativeToolTip": "Enity\\CryptoHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T00:40:02.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ComModule_General.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComModule_General.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComModule_General.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComModule_General.cs",
+              "RelativeToolTip": "ComModule\\ComModule_General.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAnwDEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T01:58:08.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EndPort.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\EndPort.cs",
+              "RelativeDocumentMoniker": "ComModule\\EndPort.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\EndPort.cs",
+              "RelativeToolTip": "ComModule\\EndPort.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAAAQwD4BAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T11:10:35.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\App.config",
+              "RelativeDocumentMoniker": "MESAPP\\App.config",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\MESAPP\\App.config",
+              "RelativeToolTip": "MESAPP\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-05T06:39:50.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GeneralEventArgs.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\GeneralEventArgs.cs",
+              "RelativeDocumentMoniker": "DataSet\\GeneralEventArgs.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\DataSet\\GeneralEventArgs.cs",
+              "RelativeToolTip": "DataSet\\GeneralEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T02:29:27.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ComUnit_ObtainProcPar.cs",
+              "DocumentMoniker": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_ObtainProcPar.cs",
+              "RelativeDocumentMoniker": "ComModule\\ComUnit_ObtainProcPar.cs",
+              "ToolTip": "E:\\\u7A0B\u5E8F\u4EE3\u7801\\MESAPP\\MESAPP_CY121 20260922\\ComModule\\ComUnit_ObtainProcPar.cs",
+              "RelativeToolTip": "ComModule\\ComUnit_ObtainProcPar.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwC0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T11:02:05.939Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
